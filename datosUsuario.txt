@@ -1,0 +1,12 @@
+
+Nombre: 3
+Correo: 3
+Teléfono: 3
+Contraseña: 3
+----------------------------
+Nombre: 4
+Correo: 4
+Teléfono: 4
+Contraseña: 4
+Saldo: 609.0
+----------------------------
